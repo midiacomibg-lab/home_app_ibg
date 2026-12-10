@@ -1392,44 +1392,38 @@
 })();
 
 /* BOTÕES LIDERANÇA */
-
 (function(){
     const container = document.getElementById("lideranca-links");
-    if(!container) return;
+    if (!container) return;
 
-    const botoes = [
-        {
-            nome: "🆕 Cadastro de Visitantes",
-            url: "https://forms.gle/S9X1ATaUPDNUQtWU8"
-        },
-        {
-            nome: "✅ Presença - Encontros",
-            url: "https://forms.gle/GCNqpkfxjqCpEAQy6"
-        },
-        {
-            nome: "📃 Briefing",
-            url: "https://forms.gle/Lfxyx9xykkbvQ9NP8"
-        },
-        {
-            nome: "👥 Relatório PGs",
-            url: "https://forms.gle/hgpWccoA6a2eKhAdA"
-        },
-        {
-            nome: "👥 Relatório Microgrupos",
-            url: "https://forms.gle/kQWfTwskv2oh6Who6"
+    const api = "https://script.google.com/macros/s/AKfycbz2n11oFReKnDF_HsSOzaoJ4_W7EdGG62RiQl-y65YSMkTEIpRFnyZxat4zGn0wj5rA/exec?tipo=lideranca";
+    const status = document.createElement("p");
+    status.setAttribute("role", "status");
+    status.textContent = "Carregando links de liderança...";
+    container.replaceChildren(status);
+
+    carregarComCache("lideranca", api, botoes => {
+        const links = document.createDocumentFragment();
+        for (const botao of botoes) {
+            const nome = String(botao?.nome ?? "").trim();
+            const url = String(botao?.url ?? "").trim();
+            if (!nome || !url) continue;
+
+            const link = document.createElement("a");
+            link.className = "leadership-button";
+            aplicarAtributosLink(link, url);
+            link.textContent = nome;
+            links.appendChild(link);
         }
-    ];
 
-    botoes.forEach(botao => {
-        const a = document.createElement("a");
-
-        a.className = "leadership-button";
-
-        aplicarAtributosLink(a, botao.url);
-
-        a.appendChild(document.createTextNode(botao.nome));
-
-        container.appendChild(a);
+        if (links.childElementCount) {
+            container.replaceChildren(links);
+        } else {
+            status.textContent = "Nenhum link de liderança cadastrado.";
+            container.replaceChildren(status);
+        }
+    }, () => {
+        status.textContent = "Não foi possível carregar os links de liderança.";
     });
 })();
 
