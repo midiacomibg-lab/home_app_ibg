@@ -401,7 +401,12 @@
 @media (prefers-reduced-motion: reduce) {
     #ibg-home-site .hero-slide { transition: none !important; }
 }
-#ibg-home-site { display: flow-root; box-sizing: border-box; padding: 0 12px 14px; border-radius: 20px; }
+#ibg-home-site { display: flow-root; box-sizing: border-box; padding: 0 0 14px; background: transparent; }
+#ibg-home-site > .hero-slider { max-width: none; margin-top: 0; box-shadow: none; }
+#ibg-home-site .section-divider,
+#ibg-home-site .eks-events-wrap,
+#ibg-home-site .yt-wrap,
+#ibg-home-site .glass-card { width: 100%; max-width: none; }
 #ibg-home-site [hidden] { display: none !important; }
 #ibg-home-site .yt-card { text-decoration: none; color: inherit; }
 #ibg-home-site .hero-slide:not(a) { cursor: default; }
@@ -492,7 +497,7 @@
                 </div>
             </section>
         </section>
-    <small class="ibg-versao">Versão.2026.12.10.18.11</small>
+    <small class="ibg-versao">Versão.2026.12.10.18.49</small>
 <script>
 (() => {
     const home = document.getElementById("ibg-home-site");
