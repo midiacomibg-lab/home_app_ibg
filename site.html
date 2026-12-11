@@ -367,6 +367,7 @@
 #ibg-home-site .hero-nav[hidden] { display: none; }
 #ibg-home-site .eks-event-title-row { display: flex; align-items: center; gap: 5px; min-width: 0; }
 #ibg-home-site .eks-event-title { min-width: 0; overflow-wrap: anywhere; }
+#ibg-home-site .eks-event-note { margin: 3px 0 0; color: #b6c2d1; font-size: .84em; font-weight: 400; font-style: italic; line-height: 1.35; white-space: pre-line; }
 #ibg-home-site .eks-event-expand { flex: 0 0 27px;
     width: 27px;
     height: 27px;
@@ -522,7 +523,7 @@
                 </div>
             </section>
         </section>
-    <small class="ibg-versao">Versão.2026.12.11.00.02</small>
+    <small class="ibg-versao">Versão.2026.12.11.11.29</small>
 <script>
 (() => {
     const home = document.getElementById("ibg-home-site");
@@ -791,7 +792,16 @@
                                 ${evento.explicacao ? '<div class="eks-event-description" hidden></div>' : ''}
                             </div>
                         </div>`;
-                    article.querySelector(".eks-event-title").textContent = evento.nome;
+                    const [titulo, ...linhasAdicionais] = evento.nome.split(/\r\n?|\n/);
+                    const title = article.querySelector(".eks-event-title");
+                    title.textContent = titulo.trim();
+                    const complemento = linhasAdicionais.map(linha => linha.trim()).filter(Boolean).join("\n");
+                    if (complemento) {
+                        const nota = document.createElement("p");
+                        nota.className = "eks-event-note";
+                        nota.textContent = complemento;
+                        title.closest(".eks-event-title-row").after(nota);
+                    }
                     if(evento.explicacao){
                         const expandButton = article.querySelector(".eks-event-expand");
                         const description = article.querySelector(".eks-event-description");
