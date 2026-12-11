@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IBG - Igreja Batista Graça - Versão.202612101559</title>
+    <title>IBG - Igreja Batista Graça - Versão.202612111129</title>
     
     <style>
         * {
@@ -762,6 +762,7 @@
   /* Explicação opcional dos eventos */
   .eks-event-title-row { display: flex; align-items: center; gap: 5px; min-width: 0; }
   .eks-event-title { min-width: 0; overflow-wrap: anywhere; }
+  .eks-event-note { margin: 3px 0 0; color: #b6c2d1; font-size: .84em; font-weight: 400; font-style: italic; line-height: 1.35; white-space: pre-line; }
   .eks-event-expand {
     flex: 0 0 27px;
     width: 27px;
@@ -1151,7 +1152,16 @@
                                 ${evento.explicacao ? '<div class="eks-event-description" hidden></div>' : ''}
                             </div>
                         </div>`;
-                    article.querySelector(".eks-event-title").textContent = evento.nome;
+                    const [titulo, ...linhasAdicionais] = evento.nome.split(/\r\n?|\n/);
+                    const title = article.querySelector(".eks-event-title");
+                    title.textContent = titulo.trim();
+                    const complemento = linhasAdicionais.map(linha => linha.trim()).filter(Boolean).join("\n");
+                    if (complemento) {
+                        const nota = document.createElement("p");
+                        nota.className = "eks-event-note";
+                        nota.textContent = complemento;
+                        title.closest(".eks-event-title-row").after(nota);
+                    }
                     if(evento.explicacao){
                         const expandButton = article.querySelector(".eks-event-expand");
                         const description = article.querySelector(".eks-event-description");
