@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IBG - Igreja Batista Graça - Versão.2026.12.15.12.55</title>
+    <title>IBG - Igreja Batista Graça - Versão.2026.12.20.18.35</title>
     
     <style>
         * {
@@ -803,14 +803,6 @@
   }
 </style>
 
-<style>
-.link-help { margin: 10px auto 18px; max-width: 560px; padding: 0 14px; color: #fff; font: 14px/1.45 system-ui,sans-serif; }
-.link-help summary { text-align:center; cursor:pointer; padding:10px; text-decoration:underline; text-underline-offset:3px; }
-.link-help[open] { background:#152436; border-radius:14px; padding-bottom:12px; }
-.link-help label { display:block; font-weight:600; margin-top:12px; }
-.link-help input { display:block; width:100%; box-sizing:border-box; font-size:16px; background:white; color:#142239; border:0; border-radius:6px; padding:9px; margin:6px 0; user-select:text; -webkit-user-select:text; }
-.link-help button,.link-help a { display:inline-block; padding:10px 14px; margin:2px 8px 2px 0; background:#e3efff; color:#142239; border:0; border-radius:8px; font:600 14px/1.5 system-ui,sans-serif; cursor:pointer; text-decoration:none; }
-</style>
 </head>
 <body>
 
@@ -1575,82 +1567,5 @@ carregarVideosYouTube();
 })();
 </script>
 
-<script>
-(() => {
-    // Lê os links quando o painel abre, inclusive os recebidos após o cache.
-    function addHelp(section, selector) {
-        const container = document.querySelector(section);
-        const panel = document.createElement("details");
-        panel.className = "link-help";
-        panel.innerHTML = '<summary>O link não abriu? Veja outras opções</summary><p>Tente abrir em outra janela ou copie o link e cole no Safari ou Chrome.</p><div></div>';
-        const list = panel.querySelector("div");
-        const links = () => [...container.querySelectorAll(selector)].filter(a => /^https?:$/.test(a.protocol));
-        function refresh() {
-            const items = links();
-            panel.hidden = !items.length;
-            if (!panel.open) return;
-            list.replaceChildren();
-            for (const a of items) {
-                const row = document.createElement("div");
-                const label = document.createElement("label");
-                const input = document.createElement("input");
-                const copy = document.createElement("button");
-                const open = document.createElement("a");
-                const status = document.createElement("div");
-                label.textContent = a.closest("article")?.querySelector(".eks-event-title")?.textContent ||
-                    a.querySelector("img")?.alt || a.innerText.trim().split("\n").join(" ") || a.hostname;
-                input.readOnly = true;
-                input.value = a.href;
-                input.addEventListener("click", () => input.select());
-                label.append(input);
-                open.href = a.href;
-                open.target = "_blank";
-                open.rel = "noopener noreferrer";
-                open.textContent = "Outra janela";
-                copy.type = "button";
-                copy.textContent = "Copiar link";
-                status.setAttribute("role", "status");
-                copy.addEventListener("click", async () => {
-                    try {
-                        await navigator.clipboard.writeText(input.value);
-                        status.textContent = "Link copiado. Cole no Safari ou Chrome.";
-                    } catch {
-                        input.focus();
-                        input.select();
-                        input.setSelectionRange(0, input.value.length);
-                        let ok = false;
-                        try { ok = document.execCommand("copy"); } catch {}
-                        status.textContent = ok ? "Link copiado. Cole no Safari ou Chrome." :
-                            "Toque e segure o endereço acima e escolha Copiar.";
-                    }
-                });
-                row.append(label, open, copy);
-                if (typeof navigator.share === "function") {
-                    const share = document.createElement("button");
-                    share.type = "button";
-                    share.textContent = "Compartilhar";
-                    share.addEventListener("click", async () => {
-                        try { await navigator.share({ url: a.href }); }
-                        catch (error) {
-                            if (error.name !== "AbortError") status.textContent = "Use Copiar link para abrir no navegador.";
-                        }
-                    });
-                    row.append(share);
-                }
-                row.append(status);
-                list.append(row);
-            }
-        }
-        container.after(panel);
-        panel.addEventListener("toggle", refresh);
-        new MutationObserver(refresh).observe(container, {childList:true, subtree:true});
-        refresh();
-    }
-    addHelp(".inscricoes-area", ".pill-button[href]");
-    addHelp(".eks-events", ".eks-event-button[href]");
-    addHelp("#lideranca-links", ".leadership-button[href]");
-    addHelp(".hero-slider", ".hero-slide[href]");
-})();
-</script>
 </body>
 </html>
