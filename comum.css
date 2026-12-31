@@ -1,0 +1,19 @@
+/* Identidade compartilhada. Usa fontes locais sem bloquear a primeira tela. */
+:root {
+  --fonte-ibg: "Avenir", "Avenir Next", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --titulo-ibg: #f2f5f9;
+}
+:is(#ibg-home-site, .eks-prefix),
+:is(#ibg-home-site, .eks-prefix) button {
+  font-family: var(--fonte-ibg);
+}
+:is(#ibg-home-site, .eks-prefix) .band-title {
+  position: relative;
+  margin: 0;
+  padding: 0 0 0 13px;
+  color: var(--titulo-ibg);
+  font: 700 clamp(19px, 2.2vw, 23px)/1.25 var(--fonte-ibg);
+  letter-spacing: -.35px;
+  text-align: left;
+  text-shadow: none;
+}
