@@ -1,0 +1,34 @@
+/* Figtree Latin variável, Fontsource 6.0.1. Licença em Figtree-OFL.txt. */
+@font-face {
+  font-family: "Figtree";
+  src: url("./figtree.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+}
+
+:root {
+  --fonte-ibg: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --titulo-ibg: #f2f5f9;
+}
+:is(#ibg-home-site, .eks-prefix),
+:is(#ibg-home-site, .eks-prefix) button {
+  font-family: var(--fonte-ibg);
+}
+:is(#ibg-home-site, .eks-prefix) .band-title {
+  position: relative;
+  margin: 0;
+  padding: 0 0 0 13px;
+  color: var(--titulo-ibg);
+  font: 800 clamp(19px, 2.2vw, 23px)/1.25 var(--fonte-ibg);
+  letter-spacing: -.35px;
+  text-align: left;
+  text-shadow: none;
+}
+
+:is(#ibg-home-site, .eks-prefix).eks-prefix :is(.eks-event-note, .eks-event-description) { font-weight: 400; }
+:is(#ibg-home-site, .eks-prefix).eks-prefix .pix-card-hint { font-weight: 500; }
+:is(#ibg-home-site, .eks-prefix).eks-prefix .schedule-card-title { font-weight: 600; }
+:is(#ibg-home-site, .eks-prefix).eks-prefix .eks-event-button { font-weight: 700; }
+:is(#ibg-home-site, .eks-prefix).eks-prefix .eks-event-title { font-weight: 750; }
+:is(#ibg-home-site, .eks-prefix).eks-prefix .schedule-card-time { font-weight: 850; }
