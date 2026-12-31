@@ -518,8 +518,39 @@
                 </div>
             </section>
         </section>
-    <small class="ibg-versao">Versão.2026.12.30.21.14</small>
+    <small class="ibg-versao">Versão.2026.12.30.21.24</small>
 
 </div>
+<script>
+(() => {
+  if (window.parent === window) return;
+  const home = document.getElementById("ibg-home-site");
+  const origens = ["https://ibg.org.br", "https://www.ibg.org.br"];
+  let anterior = 0;
+  function informar(forcar = false) {
+    const altura = Math.ceil(home.getBoundingClientRect().bottom + window.scrollY);
+    if (altura <= 0 || (!forcar && altura === anterior)) return;
+    anterior = altura;
+    const destino = origens.find(o => document.referrer.startsWith(o + "/"));
+    for (const origem of destino ? [destino] : origens) {
+      window.parent.postMessage({ tipo: "ibg:altura", altura }, origem);
+    }
+  }
+  window.addEventListener("message", e => {
+    if (e.source === window.parent && origens.includes(e.origin) &&
+        e.data?.tipo === "ibg:medir") informar(true);
+  });
+  if ("ResizeObserver" in window) {
+    new ResizeObserver(() => informar()).observe(home, { box: "border-box" });
+  } else {
+    new MutationObserver(() => informar()).observe(home, {
+      subtree: true, childList: true, attributes: true, characterData: true
+    });
+    window.addEventListener("resize", () => informar());
+  }
+  window.addEventListener("load", () => informar(true));
+  informar();
+})();
+</script>
 </body>
 </html>
