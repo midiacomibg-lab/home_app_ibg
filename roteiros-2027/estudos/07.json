@@ -41,22 +41,25 @@
   ],
   "songs": [
     {
+      "title": "Dádiva",
+      "artist": "Projeto Sola",
+      "url": "https://www.youtube.com/watch?v=55wpVGA0bEY",
+      "duration": "4:31",
+      "era": "Atual"
+    },
+    {
       "title": "Lá Está o Meu Tesouro",
       "artist": "Guilherme Kerr e O Canto das Igrejas",
       "url": "https://www.youtube.com/watch?v=MFuiCs05gG4",
-      "duration": "aprox. 4:19"
+      "duration": "aprox. 4:19",
+      "era": "Tradicional"
     },
     {
       "title": "Conquistou Meu Coração",
       "artist": "Asaph Borba",
       "url": "https://www.youtube.com/watch?v=HjeiN_QKO-A",
-      "duration": "4:26"
-    },
-    {
-      "title": "Buscai Primeiro",
-      "artist": "Vencedores por Cristo",
-      "url": "https://www.youtube.com/watch?v=c78saIQuOHo",
-      "duration": "2:51"
+      "duration": "4:26",
+      "era": "Intermediária"
     }
   ],
   "bible": [

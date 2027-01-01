@@ -41,16 +41,25 @@
   ],
   "songs": [
     {
+      "title": "Homem Deus",
+      "artist": "Projeto Sola",
+      "url": "https://www.youtube.com/watch?v=xk2BSs3eBvM",
+      "duration": "aprox. 4:39",
+      "era": "Atual"
+    },
+    {
       "title": "Rei das Nações (ao vivo)",
       "artist": "Vencedores por Cristo",
       "url": "https://www.youtube.com/watch?v=HhOf7Ri6hqE",
-      "duration": "3:23"
+      "duration": "3:23",
+      "era": "Tradicional"
     },
     {
-      "title": "Doce Nome",
-      "artist": "Vencedores por Cristo",
-      "url": "https://www.youtube.com/watch?v=nNxLdopoE1Y",
-      "duration": "3:59"
+      "title": "Colossenses 1",
+      "artist": "Projeto Sola",
+      "url": "https://www.youtube.com/watch?v=gk7XWCMwO94",
+      "duration": "aprox. 4:27",
+      "era": "Intermediária"
     }
   ],
   "bible": [

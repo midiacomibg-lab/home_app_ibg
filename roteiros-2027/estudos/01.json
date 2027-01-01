@@ -41,22 +41,25 @@
   ],
   "songs": [
     {
+      "title": "Nosso Rei",
+      "artist": "Projeto Sola",
+      "url": "https://www.youtube.com/watch?v=QBSRPNd9LAg",
+      "duration": "aprox. 3:53",
+      "era": "Atual"
+    },
+    {
       "title": "Buscai Primeiro",
       "artist": "Vencedores por Cristo",
       "url": "https://www.youtube.com/watch?v=c78saIQuOHo",
-      "duration": "2:51"
+      "duration": "2:51",
+      "era": "Tradicional"
     },
     {
-      "title": "Infinitamente Mais",
-      "artist": "Asaph Borba",
-      "url": "https://www.youtube.com/watch?v=GyW_xsW9oaU",
-      "duration": "3:53"
-    },
-    {
-      "title": "Teu Povo",
-      "artist": "Vencedores por Cristo",
-      "url": "https://www.youtube.com/watch?v=IDyVElWXCLI",
-      "duration": "3:29"
+      "title": "Teus Sonhos (ao vivo)",
+      "artist": "Fernandinho",
+      "url": "https://www.youtube.com/watch?v=SUSBNcj5Cb8",
+      "duration": "aprox. 4:39",
+      "era": "Intermediária"
     }
   ],
   "bible": [

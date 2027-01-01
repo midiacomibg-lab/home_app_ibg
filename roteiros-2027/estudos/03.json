@@ -44,19 +44,22 @@
       "title": "A Tua Palavra",
       "artist": "Asaph Borba",
       "url": "https://www.youtube.com/watch?v=wYlQhceUBmM",
-      "duration": "aprox. 4:40"
-    },
-    {
-      "title": "Lâmpada para os Meus Pés",
-      "artist": "Daniel Lüdtke",
-      "url": "https://www.youtube.com/watch?v=f_VxbpLChd8",
-      "duration": "aprox. 4:54"
+      "duration": "aprox. 4:40",
+      "era": "Atual"
     },
     {
       "title": "Vaso Novo",
       "artist": "Hinologia Cristã",
       "url": "https://www.youtube.com/watch?v=v5kMfsJvf8g",
-      "duration": ""
+      "duration": "",
+      "era": "Tradicional"
+    },
+    {
+      "title": "Lâmpada para os Meus Pés",
+      "artist": "Daniel Lüdtke",
+      "url": "https://www.youtube.com/watch?v=f_VxbpLChd8",
+      "duration": "aprox. 4:54",
+      "era": "Intermediária"
     }
   ],
   "bible": [

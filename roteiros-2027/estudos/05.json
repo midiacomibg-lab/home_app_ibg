@@ -41,22 +41,25 @@
   ],
   "songs": [
     {
-      "title": "Senhor, eu sei que Tu me sondas",
-      "artist": "Virginia Arruda",
-      "url": "https://www.youtube.com/watch?v=EYvw64m2s6k",
-      "duration": ""
+      "title": "No Secreto",
+      "artist": "Eliane Fernandes",
+      "url": "https://www.youtube.com/watch?v=cF1e7dBFlDo",
+      "duration": "aprox. 4:01",
+      "era": "Atual"
     },
     {
-      "title": "Sonda-me, Usa-me",
-      "artist": "Aline Barros",
-      "url": "https://www.youtube.com/watch?v=zUOaDzTmpNA",
-      "duration": ""
+      "title": "Logo de Manhã",
+      "artist": "Vencedores por Cristo",
+      "url": "https://www.youtube.com/watch?v=C_Jms6Qgq2w",
+      "duration": "",
+      "era": "Tradicional"
     },
     {
-      "title": "131",
+      "title": "Confissões",
       "artist": "Projeto Sola",
-      "url": "https://www.youtube.com/watch?v=8AwyBo16I1k",
-      "duration": "aprox. 4:13"
+      "url": "https://www.youtube.com/watch?v=WZDbCw7Y7jg",
+      "duration": "aprox. 4:06",
+      "era": "Intermediária"
     }
   ],
   "bible": [

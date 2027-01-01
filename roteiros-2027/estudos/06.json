@@ -41,22 +41,25 @@
   ],
   "songs": [
     {
-      "title": "Deus Cuida de Mim",
-      "artist": "Caetano Veloso e Kleber Lucas",
-      "url": "https://www.youtube.com/watch?v=vLxy2E5oD2Q",
-      "duration": "aprox. 3:45"
+      "title": "Seguro",
+      "artist": "Projeto Sola",
+      "url": "https://www.youtube.com/watch?v=AbGtzfmbrvk",
+      "duration": "4:24",
+      "era": "Atual"
+    },
+    {
+      "title": "Cada Instante",
+      "artist": "Vencedores por Cristo",
+      "url": "https://www.youtube.com/watch?v=mh3ytcvfcEM",
+      "duration": "3:25",
+      "era": "Tradicional"
     },
     {
       "title": "Deus é Deus",
       "artist": "Delino Marçal",
       "url": "https://www.youtube.com/watch?v=iE0q-pV8jGQ",
-      "duration": "4:31"
-    },
-    {
-      "title": "Seguro",
-      "artist": "Projeto Sola",
-      "url": "https://www.youtube.com/watch?v=AbGtzfmbrvk",
-      "duration": "4:24"
+      "duration": "4:31",
+      "era": "Intermediária"
     }
   ],
   "bible": [

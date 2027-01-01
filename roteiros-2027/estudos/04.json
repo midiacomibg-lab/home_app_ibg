@@ -41,16 +41,25 @@
   ],
   "songs": [
     {
+      "title": "Não Há o Que Temer",
+      "artist": "Isadora Pompeo",
+      "url": "https://www.youtube.com/watch?v=4rmJLUIRBvA",
+      "duration": "aprox. 4:12",
+      "era": "Atual"
+    },
+    {
+      "title": "Firme nas Promessas",
+      "artist": "Milton Cardoso",
+      "url": "https://www.youtube.com/watch?v=UnJaCn2awkM",
+      "duration": "",
+      "era": "Tradicional"
+    },
+    {
       "title": "Ainda Que a Figueira",
       "artist": "Fernandinho",
       "url": "https://www.youtube.com/watch?v=R1NNH6cF5PM",
-      "duration": "4:22"
-    },
-    {
-      "title": "Descansarei",
-      "artist": "Matheus Rizzo",
-      "url": "https://www.youtube.com/watch?v=baZkJI5D0K8",
-      "duration": "aprox. 4 min"
+      "duration": "4:22",
+      "era": "Intermediária"
     }
   ],
   "bible": [

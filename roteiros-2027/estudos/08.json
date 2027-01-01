@@ -41,22 +41,25 @@
   ],
   "songs": [
     {
+      "title": "131",
+      "artist": "Projeto Sola",
+      "url": "https://www.youtube.com/watch?v=8AwyBo16I1k",
+      "duration": "aprox. 4:13",
+      "era": "Atual"
+    },
+    {
+      "title": "Tu És Fiel",
+      "artist": "Fernandinho",
+      "url": "https://www.youtube.com/watch?v=D26VUkBrZik",
+      "duration": "aprox. 5:06",
+      "era": "Tradicional"
+    },
+    {
       "title": "Deus Cuida de Mim",
       "artist": "Kleber Lucas",
       "url": "https://www.youtube.com/watch?v=hBm6cXUy7ng",
-      "duration": "4:05"
-    },
-    {
-      "title": "Logo de Manhã",
-      "artist": "Vencedores por Cristo",
-      "url": "https://www.youtube.com/watch?v=C_Jms6Qgq2w",
-      "duration": ""
-    },
-    {
-      "title": "Seguro",
-      "artist": "Projeto Sola",
-      "url": "https://www.youtube.com/watch?v=AbGtzfmbrvk",
-      "duration": "4:24"
+      "duration": "4:05",
+      "era": "Intermediária"
     }
   ],
   "bible": [
