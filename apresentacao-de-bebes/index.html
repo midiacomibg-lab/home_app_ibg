@@ -1,0 +1,103 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Apresentação de Bebês | IBG</title><meta name="robots" content="noindex"><style>
+body{margin:0;background:#eef3f1;color:#18332e;font:16px system-ui}main{max-width:650px;margin:auto;padding:28px 20px 60px}h1{font-family:Georgia,serif;font-size:clamp(2rem,7vw,3rem);line-height:1.05}form{background:white;padding:clamp(16px,4vw,30px);border-radius:18px}fieldset{border:1px solid #b6cbc4;border-radius:10px;margin:0 0 16px;padding:14px}label{display:block;font-weight:600;margin:12px 0}input,select,button{box-sizing:border-box;width:100%;font:inherit;padding:10px;margin-top:5px;border-radius:7px;border:1px solid #78938a;background:white}button{background:#164d40;color:white;font-weight:700;cursor:pointer}button:disabled{opacity:.6}p{line-height:1.5}</style></head><body><main>
+<p>Igreja Batista da Graça</p><h1>Apresentação de Bebês</h1>
+<section aria-label="Antes de começar">
+<h2>Filhos são bênção do Senhor!</h2>
+<p>Como Igreja Batista, entendemos que bebês ainda não têm consciência para optar pelo batismo. Cabe a nós apresentá-los a Deus e à comunidade, consagrando-os, pedindo as bênçãos do Senhor sobre suas vidas e nos comprometendo a criá-los na presença de Deus.</p>
+<blockquote>“Então Jesus chamou a si os meninos, dizendo: Deixai vir a mim os pequeninos, e não os impeçais, porque dos tais é o reino de Deus.” <cite>Lucas 18:16</cite></blockquote>
+<p>Antes de preencher, tenha em mãos:</p>
+<ul><li>Nome e contato dos pais</li><li>Nome e data de nascimento do bebê</li><li>De 5 a 10 fotos do bebê</li></ul>
+<p>A equipe pastoral vai avaliar o pedido e entrar em contato para confirmar a apresentação.</p>
+</section>
+<form id="form"><fieldset><legend>Pai</legend><label>Nome completo<input name="pai" maxlength="120"></label><label>Celular com DDD<input name="paiTel" type="tel" maxlength="24"></label><label>Vínculo com a IBG<select name="paiV"><option value="">Selecione</option><option>Membro oficial da IBG</option><option>Frequentador da IBG sem vínculo de membresia</option><option>Não frequenta a IBG</option><option>Não sei se consto na membresia</option></select></label></fieldset><fieldset><legend>Mãe</legend><label>Nome completo<input name="mae" maxlength="120"></label><label>Celular com DDD<input name="maeTel" type="tel" maxlength="24"></label><label>Vínculo com a IBG<select name="maeV"><option value="">Selecione</option><option>Membro oficial da IBG</option><option>Frequentador da IBG sem vínculo de membresia</option><option>Não frequenta a IBG</option><option>Não sei se consto na membresia</option></select></label></fieldset>
+<label>Se houver parentesco com algum membro da IBG, informe o nome e o parentesco<input name="parentesco" maxlength="240"></label>
+<fieldset><legend>Bebê</legend><label>Nome completo<input name="bebe" required maxlength="120"></label>
+<label>Data de nascimento<input name="nascimento" type="date" required></label></fieldset>
+<label>Data desejada<select name="data" required><option value="">Carregando datas…</option></select></label>
+<p>As apresentações geralmente acontecem no primeiro domingo do mês à noite. Pedimos 14 dias de antecedência.</p>
+<label>Envie de 5 a 10 fotos para exibição na celebração<input id="fotos" type="file" accept="image/*" multiple required></label>
+<p>Escolha fotos adequadas para exibição pública. Evite imagens de parto. As fotos enviadas ficam em uma pasta do Drive acessível a quem tem o link.</p>
+<label hidden>Deixe em branco<input name="site" tabindex="-1" autocomplete="off"></label>
+<button disabled>Enviar solicitação</button>
+<p id="status" role="status" aria-live="polite"></p></form></main>
+<script>
+const form = document.getElementById('form');
+const statusBox = document.getElementById('status');
+const endpoint = "https://script.google.com/macros/s/AKfycbzfuUJasd35AGa4Q4F6Funr6eFxRcFuc6gA33XUjq0oph9JicBZNbYWlsFFNAw3LV9e/exec";
+const dataDesejada = form.elements.namedItem('data');
+const botaoEnviar = form.querySelector('button');
+async function carregarDatas() {
+  botaoEnviar.disabled = true;
+  try {
+    const resposta = await fetch(endpoint + '?api=datas', {credentials:'omit', cache:'no-store'});
+    if (!resposta.ok) throw new Error('Falha ao carregar as datas.');
+    const {datas, hoje} = await resposta.json();
+    const selecionada = dataDesejada.value;
+    dataDesejada.replaceChildren(new Option(datas.length ? 'Selecione' : 'Sem datas disponíveis', ''));
+    for (const data of datas) dataDesejada.add(new Option(data.split('-').reverse().join('/') + ' às 18h', data));
+    if (datas.includes(selecionada)) dataDesejada.value = selecionada;
+    form.elements.namedItem('nascimento').max = hoje;
+    botaoEnviar.disabled = !datas.length;
+  } catch {
+    dataDesejada.replaceChildren(new Option('Datas indisponíveis', ''));
+    statusBox.textContent = 'Não foi possível carregar as datas. Atualize a página ou entre em contato com a IBG.';
+  }
+}
+carregarDatas();
+async function preparar(foto) {
+  const url = URL.createObjectURL(foto);
+  try {
+    const imagem = new Image();
+    imagem.src = url;
+    await imagem.decode();
+    const escala = Math.min(1, 1600 / Math.max(imagem.width, imagem.height));
+    const tela = document.createElement('canvas');
+    tela.width = Math.max(1, Math.round(imagem.width * escala));
+    tela.height = Math.max(1, Math.round(imagem.height * escala));
+    const desenho = tela.getContext('2d');
+    desenho.fillStyle = '#fff';
+    desenho.fillRect(0,0,tela.width,tela.height);
+    desenho.drawImage(imagem,0,0,tela.width,tela.height);
+    for (const qualidade of [.82,.65,.45]) {
+      const base64 = tela.toDataURL('image/jpeg', qualidade).split(',')[1];
+      if (base64.length < 1333334) return base64;
+    }
+    throw new Error('Foto grande demais.');
+  } finally { URL.revokeObjectURL(url); }
+}
+form.addEventListener('submit', async evento => {
+  evento.preventDefault();
+  const dados = Object.fromEntries(new FormData(form));
+  const fotos = [...document.getElementById('fotos').files];
+  if (fotos.length < 5 || fotos.length > 10) {
+    statusBox.textContent = 'Selecione de 5 a 10 fotos.';
+    return;
+  }
+  const botao = form.querySelector('button');
+  botao.disabled = true;
+  statusBox.textContent = 'Preparando e enviando as fotos…';
+  try {
+    dados.fotos = [];
+    for (const foto of fotos) dados.fotos.push(await preparar(foto));
+  } catch {
+    statusBox.textContent = 'Não conseguimos abrir ou reduzir uma foto. Tente usar imagens JPEG ou PNG.';
+    botao.disabled = false;
+    return;
+  }
+  try {
+    const respostaHttp = await fetch(endpoint, {
+      method:'POST', credentials:'omit',
+      headers:{'Content-Type':'text/plain;charset=UTF-8'},
+      body:JSON.stringify(dados)
+    });
+    if (!respostaHttp.ok) throw new Error('Falha de comunicação.');
+    const resposta = await respostaHttp.json();
+    statusBox.textContent = resposta.mensagem;
+    if (resposta.ok) form.reset();
+  } catch {
+    statusBox.textContent = 'Não foi possível verificar o envio. Entre em contato com a IBG antes de tentar novamente.';
+  } finally {
+    botao.disabled = false;
+  }
+});
+</script></body></html>
