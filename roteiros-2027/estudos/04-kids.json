@@ -1,0 +1,80 @@
+{
+  "week": 4,
+  "title": "Deus me ouve enquanto espero",
+  "reference": "Salmo 13:1, 3 e 5",
+  "idea": "Podemos conversar sinceramente com Deus sobre o que sentimos e confiar em seu amor enquanto esperamos.",
+  "intro": "Você já precisou esperar bastante por alguma coisa? Às vezes esperamos por uma notícia boa, por alguém que amamos ou por algo que pedimos a Deus. Davi também passou por momentos difíceis. Ele ficou triste, fez perguntas e pediu ajuda a Deus. Mesmo sem saber quando tudo iria mudar, lembrou que Deus o amava. Podemos falar com Deus sobre a tristeza, a raiva, o medo e a alegria. Não precisamos fingir que está tudo bem nem esperar sozinhos.",
+  "keywords": [
+    "Oração",
+    "Espera",
+    "Sentimentos",
+    "Amor",
+    "Confiança"
+  ],
+  "bible": [
+    "1 Até quando, Senhor? Esquecerás de mim para sempre? Até quando esconderás de mim o teu rosto?",
+    "3 Olha para mim e responde-me, Senhor, meu Deus!",
+    "5 Quanto a mim, confio no teu amor leal; meu coração se alegrará na tua salvação."
+  ],
+  "bibleNote": "Versículos em linguagem própria de apoio. Leia Salmo 13:1, 3 e 5 na Bíblia do grupo.",
+  "questions": [
+    {
+      "text": "Como você costuma se sentir quando precisa esperar bastante por alguma coisa?",
+      "tip": "Dê exemplos simples, como esperar a hora de brincar ou uma visita. Quem preferir pode falar de um personagem inventado."
+    },
+    {
+      "text": "No Salmo 13:1, 3 e 5, o que Davi diz a Deus quando está triste? Em quem ele continua confiando?",
+      "tip": "Aponte as perguntas, o pedido de ajuda e a confiança no amor de Deus. Explique que o salmo não diz que a espera acabou."
+    },
+    {
+      "text": "Quando precisar esperar por algo nesta semana, o que você pode fazer lembrando do exemplo de Davi?",
+      "tip": "Incentive a conversar com Deus sobre o que sente, pedir ajuda a um adulto de confiança ou acolher alguém que também esteja esperando."
+    }
+  ],
+  "icebreakers": [
+    {
+      "level": "Mais elaborada",
+      "title": "Plantando esperança",
+      "duration": "15–20 min",
+      "preparation": "Copos transparentes, algodão, feijões, lápis, etiquetas e um pouco de água. Orientação de um adulto.",
+      "text": "Cada criança prepara um copo com algodão úmido e sementes de feijão, decora a etiqueta com 'Deus me ama enquanto espero' e leva para casa. Conversem sobre cuidar da semente e esperar sem saber exatamente quando ela vai brotar. Explique que é uma lembrança da confiança, não uma garantia de que tudo acontecerá como queremos."
+    },
+    {
+      "level": "Intermediária",
+      "title": "Cartão de conversa com Deus",
+      "duration": "10–12 min",
+      "preparation": "Cartões dobráveis e lápis de cor.",
+      "text": "Em um lado, a criança desenha um sentimento ou um pedido que quiser apresentar a Deus; no outro, desenha algo que a lembra do cuidado dele ou uma pessoa de confiança. Não é preciso mostrar os desenhos ao grupo. Levem os cartões para conversar e orar com a família."
+    },
+    {
+      "level": "Simples",
+      "title": "Três gestos da oração",
+      "duration": "5–8 min",
+      "preparation": "Nenhum material.",
+      "text": "Criem três gestos para as ideias do salmo: contar a Deus o que sinto, pedir ajuda, lembrar do seu amor. O líder guia o grupo pelos três gestos, com liberdade para participar ou ficar quieto. Convidem as crianças a ensiná-los à família."
+    }
+  ],
+  "conclusion": "Mesmo quando precisamos esperar, Deus nos ouve, continua nos amando e podemos pedir ajuda.",
+  "step": "Nesta semana, escolha um momento para conversar com Deus sobre como você se sente. Se algo estiver difícil, procure um adulto de confiança e lembre-se do Salmo 13:5.",
+  "guidance": "Acolha perguntas e sentimentos sem sugerir que a tristeza venha de falta de fé. Não peça que crianças relatem experiências difíceis em público. Encoraje a oração e a busca de apoio de um adulto seguro; se uma criança contar uma situação de perigo, acolha sem expor e siga o protocolo de proteção infantil da igreja.",
+  "songs": [
+    {
+      "title": "Deus Cuida de Mim",
+      "artist": "Pequenos Atos",
+      "url": "https://www.youtube.com/watch?v=8TsFCCQsGSs",
+      "duration": "4:03"
+    },
+    {
+      "title": "Jesus Me Ama",
+      "artist": "3 Palavrinhas",
+      "url": "https://www.youtube.com/watch?v=eGJRUWY8jdo",
+      "duration": "aprox. 2:17"
+    },
+    {
+      "title": "Meu Barco",
+      "artist": "3 Palavrinhas Mini Exploradores",
+      "url": "https://www.youtube.com/watch?v=Y-L1WC6i5Aw",
+      "duration": ""
+    }
+  ]
+}

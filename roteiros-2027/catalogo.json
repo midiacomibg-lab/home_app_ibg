@@ -1,0 +1,887 @@
+[
+  {
+    "week": 1,
+    "title": "Comece pelo essencial",
+    "author": "Pr. Segundo Almeida",
+    "start": "2027-01-04",
+    "end": "2027-01-10",
+    "source": "https://hub.cbesp.org.br/devocional/1",
+    "prepared": true,
+    "versions": {
+      "kids": {
+        "prepared": true
+      },
+      "teen": {
+        "prepared": true
+      }
+    },
+    "release": "2027-01-01"
+  },
+  {
+    "week": 2,
+    "title": "Antes de tudo, Deus",
+    "author": "Pr. Hugo Evandro Barbosa Silveira",
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "source": "https://hub.cbesp.org.br/devocional/2",
+    "prepared": true,
+    "versions": {
+      "kids": {
+        "prepared": true
+      },
+      "teen": {
+        "prepared": true
+      }
+    }
+  },
+  {
+    "week": 3,
+    "title": "A Palavra para os dias comuns",
+    "author": "Pr. Bruno Ramos",
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "source": "https://hub.cbesp.org.br/devocional/3",
+    "prepared": true,
+    "versions": {
+      "kids": {
+        "prepared": true
+      },
+      "teen": {
+        "prepared": true
+      }
+    }
+  },
+  {
+    "week": 4,
+    "title": "Quando Deus parece em silêncio",
+    "author": "Pr. Fernando Vargas da Costa",
+    "start": "2027-01-25",
+    "end": "2027-01-31",
+    "source": "https://hub.cbesp.org.br/devocional/4",
+    "prepared": true,
+    "versions": {
+      "kids": {
+        "prepared": true
+      },
+      "teen": {
+        "prepared": true
+      }
+    }
+  },
+  {
+    "week": 5,
+    "title": "Volte para o secreto",
+    "author": "Pr. André Mira",
+    "start": "2027-02-01",
+    "end": "2027-02-07",
+    "source": "https://hub.cbesp.org.br/devocional/5",
+    "prepared": true,
+    "versions": {
+      "kids": {
+        "prepared": true
+      },
+      "teen": {
+        "prepared": true
+      }
+    }
+  },
+  {
+    "week": 6,
+    "title": "Você não precisa carregar tudo",
+    "author": "Pr. Eliezer Victor Ramos",
+    "start": "2027-02-08",
+    "end": "2027-02-14",
+    "source": "https://hub.cbesp.org.br/devocional/6",
+    "prepared": true,
+    "versions": {
+      "kids": {
+        "prepared": true
+      },
+      "teen": {
+        "prepared": true
+      }
+    }
+  },
+  {
+    "week": 7,
+    "title": "O que está ocupando o seu coração?",
+    "author": "Pr. Honório Amadeu Junior",
+    "start": "2027-02-15",
+    "end": "2027-02-21",
+    "source": "https://hub.cbesp.org.br/devocional/7",
+    "prepared": true,
+    "versions": {
+      "kids": {
+        "prepared": true
+      },
+      "teen": {
+        "prepared": true
+      }
+    }
+  },
+  {
+    "week": 8,
+    "title": "Aprenda a descansar",
+    "author": "Pr. Abmael Araújo Dias Filho",
+    "start": "2027-02-22",
+    "end": "2027-02-28",
+    "source": "https://hub.cbesp.org.br/devocional/8",
+    "prepared": true,
+    "versions": {
+      "kids": {
+        "prepared": true
+      },
+      "teen": {
+        "prepared": true
+      }
+    }
+  },
+  {
+    "week": 9,
+    "title": "Fé para a semana",
+    "author": "Pr. Roberto Correa Junior",
+    "start": "2027-03-01",
+    "end": "2027-03-07",
+    "source": "https://hub.cbesp.org.br/devocional/9",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 10,
+    "title": "Aprenda com as mulheres",
+    "author": "Alexandra Bezerra da Silva Barros",
+    "start": "2027-03-08",
+    "end": "2027-03-14",
+    "source": "https://hub.cbesp.org.br/devocional/10",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 11,
+    "title": "Deus também trabalha no processo",
+    "author": "Pr. Clóvis Gomes da Silva Jr.",
+    "start": "2027-03-15",
+    "end": "2027-03-21",
+    "source": "https://hub.cbesp.org.br/devocional/11",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 12,
+    "title": "A graça é maior que o seu passado",
+    "author": "Pr. Eliezer Ferreira de Almeida",
+    "start": "2027-03-22",
+    "end": "2027-03-28",
+    "source": "https://hub.cbesp.org.br/devocional/12",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 13,
+    "title": "A cruz muda tudo",
+    "author": "Pr. Sandro Gomes Correia",
+    "start": "2027-03-29",
+    "end": "2027-04-04",
+    "source": "https://hub.cbesp.org.br/devocional/13",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 14,
+    "title": "Ainda há esperança",
+    "author": "Pr. Silvestre Alves da Silva Junior",
+    "start": "2027-04-05",
+    "end": "2027-04-11",
+    "source": "https://hub.cbesp.org.br/devocional/14",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 15,
+    "title": "Ainda há esperança",
+    "author": "Pr. Matheus Gonçalves Machado de Azevedo",
+    "start": "2027-04-12",
+    "end": "2027-04-18",
+    "source": "https://hub.cbesp.org.br/devocional/15",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 16,
+    "title": "Menos aparência, mais essência",
+    "author": "Pr. Paulo Eduardo",
+    "start": "2027-04-19",
+    "end": "2027-04-25",
+    "source": "https://hub.cbesp.org.br/devocional/16",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 17,
+    "title": "Obedecer quando é difícil",
+    "author": "Pr. Samuel Stroppa",
+    "start": "2027-04-26",
+    "end": "2027-05-02",
+    "source": "https://hub.cbesp.org.br/devocional/17",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 18,
+    "title": "O corpo também faz parte da fé",
+    "author": "Pr. Rafael Correia",
+    "start": "2027-05-03",
+    "end": "2027-05-09",
+    "source": "https://hub.cbesp.org.br/devocional/18",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 19,
+    "title": "Uma fé que começa em casa",
+    "author": "Pr. Emanuel Batista Uchôa",
+    "start": "2027-05-10",
+    "end": "2027-05-16",
+    "source": "https://hub.cbesp.org.br/devocional/19",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 20,
+    "title": "Conversas que precisam acontecer",
+    "author": "Pr. Geandre Lopes",
+    "start": "2027-05-17",
+    "end": "2027-05-23",
+    "source": "https://hub.cbesp.org.br/devocional/20",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 21,
+    "title": "Perdoar também é liberdade",
+    "author": "Pr. Oswaldo Chiquitelli",
+    "start": "2027-05-24",
+    "end": "2027-05-30",
+    "source": "https://hub.cbesp.org.br/devocional/21",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 22,
+    "title": "Relacionamentos que fazem bem",
+    "author": "Pr. Carlos Jones",
+    "start": "2027-05-31",
+    "end": "2027-06-06",
+    "source": "https://hub.cbesp.org.br/devocional/22",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 23,
+    "title": "Como manter a alegria em tempos difíceis?",
+    "author": "Pr. Vagner Vaelatti",
+    "start": "2027-06-07",
+    "end": "2027-06-13",
+    "source": "https://hub.cbesp.org.br/devocional/23",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 24,
+    "title": "Aprenda com os homens",
+    "author": "Pr. Alberto Rocha dos Santos Junior",
+    "start": "2027-06-14",
+    "end": "2027-06-20",
+    "source": "https://hub.cbesp.org.br/devocional/24",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 25,
+    "title": "O coração também precisa de cuidado",
+    "author": "Pr. Darcy Sborowski Júnior",
+    "start": "2027-06-21",
+    "end": "2027-06-27",
+    "source": "https://hub.cbesp.org.br/devocional/25",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 26,
+    "title": "Não viva no automático",
+    "author": "Pr. André Gava",
+    "start": "2027-06-28",
+    "end": "2027-07-04",
+    "source": "https://hub.cbesp.org.br/devocional/26",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 27,
+    "title": "O que você faz com o que Deus te deu?",
+    "author": "Pr. Sergio Moreira dos Santos",
+    "start": "2027-07-05",
+    "end": "2027-07-11",
+    "source": "https://hub.cbesp.org.br/devocional/27",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 28,
+    "title": "Chamados para servir",
+    "author": "Pr. Luciano Santágueda",
+    "start": "2027-07-12",
+    "end": "2027-07-18",
+    "source": "https://hub.cbesp.org.br/devocional/28",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 29,
+    "title": "Até que todos saibam",
+    "author": "Pr. Marcos Grava",
+    "start": "2027-07-19",
+    "end": "2027-07-25",
+    "source": "https://hub.cbesp.org.br/devocional/29",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 30,
+    "title": "Sua cidade também é campo missionário",
+    "author": "Pr. Segundo Almeida",
+    "start": "2027-07-26",
+    "end": "2027-08-01",
+    "source": "https://hub.cbesp.org.br/devocional/30",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 31,
+    "title": "Aprenda com os jovens",
+    "author": "Pr. Guilherme Lenke de Paula",
+    "start": "2027-08-02",
+    "end": "2027-08-08",
+    "source": "https://hub.cbesp.org.br/devocional/31",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 32,
+    "title": "Fé em tempos de distração",
+    "author": "Pr. Segundo Almeida",
+    "start": "2027-08-09",
+    "end": "2027-08-15",
+    "source": "https://hub.cbesp.org.br/devocional/32",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 33,
+    "title": "Quem influencia quem?",
+    "author": "Pr. Clauber Carrenho",
+    "start": "2027-08-16",
+    "end": "2027-08-22",
+    "source": "https://hub.cbesp.org.br/devocional/33",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 34,
+    "title": "Escolhas que constroem o futuro",
+    "author": "Pr. Richard Carvalho",
+    "start": "2027-08-23",
+    "end": "2027-08-29",
+    "source": "https://hub.cbesp.org.br/devocional/34",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 35,
+    "title": "Propósito para a vida comum",
+    "author": "Pr. Marcelo Santos",
+    "start": "2027-08-30",
+    "end": "2027-09-05",
+    "source": "https://hub.cbesp.org.br/devocional/35",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 36,
+    "title": "Quando os planos mudam",
+    "author": "Pr. Fernando Fernandes",
+    "start": "2027-09-06",
+    "end": "2027-09-12",
+    "source": "https://hub.cbesp.org.br/devocional/36",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 37,
+    "title": "Ansiedade não precisa decidir por você",
+    "author": "Pr. Rogério Cavelho",
+    "start": "2027-09-13",
+    "end": "2027-09-19",
+    "source": "https://hub.cbesp.org.br/devocional/37",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 38,
+    "title": "Dias difíceis também nos formam",
+    "author": "Pr. Marcos Davi Ferreira de Andrade",
+    "start": "2027-09-20",
+    "end": "2027-09-26",
+    "source": "https://hub.cbesp.org.br/devocional/38",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 39,
+    "title": "Continue",
+    "author": "Pr. Marcelo Gomes Longo",
+    "start": "2027-09-27",
+    "end": "2027-10-03",
+    "source": "https://hub.cbesp.org.br/devocional/39",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 40,
+    "title": "Aprenda com as crianças",
+    "author": "Thiago Grulha",
+    "start": "2027-10-04",
+    "end": "2027-10-10",
+    "source": "https://hub.cbesp.org.br/devocional/40",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 41,
+    "title": "Uma fé que pode ser vista",
+    "author": "Pr. Ricardo Capler",
+    "start": "2027-10-11",
+    "end": "2027-10-17",
+    "source": "https://hub.cbesp.org.br/devocional/41",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 42,
+    "title": "Jesus fora das quatro paredes",
+    "author": "Maristela Massacesi Sanches da Silva",
+    "start": "2027-10-18",
+    "end": "2027-10-24",
+    "source": "https://hub.cbesp.org.br/devocional/42",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 43,
+    "title": "Generosidade é mais que dinheiro",
+    "author": "Pr. Marcos Antonio Peres",
+    "start": "2027-10-25",
+    "end": "2027-10-31",
+    "source": "https://hub.cbesp.org.br/devocional/43",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 44,
+    "title": "Quando ninguém está vendo",
+    "author": "Pr. Elias Soares",
+    "start": "2027-11-01",
+    "end": "2027-11-07",
+    "source": "https://hub.cbesp.org.br/devocional/44",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 45,
+    "title": "Sirva sem precisar aparecer",
+    "author": "Pr. Edmilson de Morais Lara",
+    "start": "2027-11-08",
+    "end": "2027-11-14",
+    "source": "https://hub.cbesp.org.br/devocional/45",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 46,
+    "title": "Ninguém cresce sozinho",
+    "author": "Pr. Sidney Roberto Machado da Silva",
+    "start": "2027-11-15",
+    "end": "2027-11-21",
+    "source": "https://hub.cbesp.org.br/devocional/46",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 47,
+    "title": "Pensar também faz parte da fé",
+    "author": "Pr. Átila da Silva",
+    "start": "2027-11-22",
+    "end": "2027-11-28",
+    "source": "https://hub.cbesp.org.br/devocional/47",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 48,
+    "title": "Gratidão muda a maneira de enxergar",
+    "author": "Pr. Júnior Martins",
+    "start": "2027-11-29",
+    "end": "2027-12-05",
+    "source": "https://hub.cbesp.org.br/devocional/48",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 49,
+    "title": "Quando a Bíblia confronta você",
+    "author": "Pr. Rivanildo Segundo Guedes",
+    "start": "2027-12-06",
+    "end": "2027-12-12",
+    "source": "https://hub.cbesp.org.br/devocional/49",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 50,
+    "title": "Aprenda a esperar",
+    "author": "Pr. Alípio Coutinho Jr.",
+    "start": "2027-12-13",
+    "end": "2027-12-19",
+    "source": "https://hub.cbesp.org.br/devocional/50",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 51,
+    "title": "Deus entrou na nossa história",
+    "author": "Pr. William Tenório Quintela",
+    "start": "2027-12-20",
+    "end": "2027-12-26",
+    "source": "https://hub.cbesp.org.br/devocional/51",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  },
+  {
+    "week": 52,
+    "title": "O que Deus fez em você este ano?",
+    "author": "Pr. Renato Buzo",
+    "start": "2027-12-27",
+    "end": "2027-12-31",
+    "source": "https://hub.cbesp.org.br/devocional/52",
+    "prepared": false,
+    "versions": {
+      "kids": {
+        "prepared": false
+      },
+      "teen": {
+        "prepared": false
+      }
+    }
+  }
+]

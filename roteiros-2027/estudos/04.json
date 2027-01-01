@@ -1,0 +1,65 @@
+{
+  "week": 4,
+  "reference": "Salmo 13",
+  "idea": "A espera pode ser vivida com honestidade diante de Deus e confiança em seu caráter, mesmo sem respostas imediatas.",
+  "intro": "Estamos acostumados a receber respostas rapidamente. Quando uma oração parece não ser respondida, ficamos tentados a interpretar a espera como abandono. No Salmo 13, Davi não esconde sua angústia: ele pergunta, clama por auxílio e afirma sua confiança no amor de Deus. O texto não descreve uma solução instantânea. Ele mostra que podemos continuar caminhando com Deus enquanto esperamos.",
+  "questions": [
+    {
+      "text": "O que costuma tornar a espera difícil, especialmente quando uma situação importante parece não mudar?",
+      "tip": "Acolha sentimentos e exemplos cotidianos. Ninguém precisa compartilhar uma perda ou experiência dolorosa."
+    },
+    {
+      "text": "Como Davi fala com Deus no Salmo 13? O que muda entre o início e o final da oração, mesmo sem o salmo afirmar que as circunstâncias mudaram?",
+      "tip": "Identifique lamento, pedido e confiança. Não ofereça promessas fáceis nem associe sofrimento a falta de fé."
+    },
+    {
+      "text": "À luz desse salmo, como você pode levar a Deus uma espera com honestidade e oferecer presença a alguém que também esteja esperando?",
+      "tip": "Incentive um passo concreto: oração sincera, conversa com pessoa confiável, escuta ou ajuda prática."
+    }
+  ],
+  "conclusion": "O silêncio que percebemos não significa que Deus nos abandonou. A fé permite lamentar e confiar ao mesmo tempo. Nosso grupo pode ser um lugar de cuidado, onde ninguém precisa enfrentar a espera sozinho.",
+  "step": "Escolha um louvor que expresse confiança em Deus. Durante a semana, ouça-o ou cante-o quando a espera pesar; compartilhe um pedido de oração com alguém de confiança.",
+  "icebreakers": [
+    {
+      "level": "Mais elaborada",
+      "title": "Caixa da espera",
+      "preparation": "Prepare uma caixa com objetos cotidianos: relógio, semente, envelope e chave.",
+      "text": "Cada pessoa tira um objeto e diz como ele pode representar uma espera. Conversem sobre paciência e esperança."
+    },
+    {
+      "level": "Intermediária",
+      "title": "Enquanto espero",
+      "preparation": "Papel e caneta (opcionais).",
+      "text": "Anotem uma espera, o que sentem e onde buscam segurança. Quem quiser compartilha um modo de apoiar alguém que também esteja esperando."
+    },
+    {
+      "level": "Simples",
+      "title": "O tempo que custa",
+      "preparation": "Nenhum material.",
+      "text": "Compartilhe, se quiser, algo cotidiano que lhe exige paciência."
+    }
+  ],
+  "songs": [
+    {
+      "title": "Ainda Que a Figueira",
+      "artist": "Fernandinho",
+      "url": "https://www.youtube.com/watch?v=R1NNH6cF5PM",
+      "duration": "4:22"
+    },
+    {
+      "title": "Descansarei",
+      "artist": "Matheus Rizzo",
+      "url": "https://www.youtube.com/watch?v=baZkJI5D0K8",
+      "duration": "aprox. 4 min"
+    }
+  ],
+  "bible": [
+    "1 Até quando, Senhor? Esquecerás de mim para sempre? Até quando esconderás de mim o teu rosto?",
+    "2 Até quando terei inquietação na alma e tristeza no coração dia após dia? Até quando meu inimigo prevalecerá sobre mim?",
+    "3 Olha para mim e responde-me, Senhor, meu Deus! Ilumina meus olhos, para que eu não adormeça na morte;",
+    "4 para que meu inimigo não diga: 'Eu o venci', e meus adversários não se alegrem se eu cair.",
+    "5 Quanto a mim, confio no teu amor leal; meu coração se alegrará na tua salvação.",
+    "6 Cantarei ao Senhor, pois ele tem sido bondoso comigo."
+  ],
+  "bibleNote": "Tradução de apoio em linguagem própria da adaptação; sugerimos conferir a passagem na Bíblia utilizada pelo grupo."
+}

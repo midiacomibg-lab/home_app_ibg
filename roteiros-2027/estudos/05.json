@@ -1,0 +1,89 @@
+{
+  "week": 5,
+  "reference": "Salmo 139:1–24",
+  "idea": "Deus nos conhece por inteiro e permanece presente. Podemos abandonar as máscaras e cultivar diante dele uma vida sincera, mesmo quando ninguém está olhando.",
+  "intro": "É possível cuidar da imagem que apresentamos aos outros e negligenciar o que acontece em nosso coração. No Salmo 139, a presença de Deus alcança pensamentos, palavras, lugares e dias: nada em nós lhe é desconhecido. Isso não precisa ser vivido como vigilância ameaçadora, mas como segurança para uma relação honesta com o Senhor. Oração, silêncio, confissão, escuta da Palavra e constância não servem para construir reputação religiosa. São formas de nos abrir à graça de Deus e deixar que a comunhão com ele transforme nossas escolhas e nosso jeito de tratar as pessoas.",
+  "questions": [
+    {
+      "text": "Quando ninguém está olhando, o que costuma ser diferente em nossa rotina e nas motivações das nossas escolhas?",
+      "tip": "Converse sobre tempo, intenção, serviço e hábitos privados sem exigir confidências."
+    },
+    {
+      "text": "O que o Salmo 139:1–12 e 23–24 revela sobre o conhecimento, a presença de Deus e o convite para que ele transforme nosso interior?",
+      "tip": "Destaque a presença que sustenta, não vigilância humana. Deus conhece por inteiro e o salmista se abre à transformação."
+    },
+    {
+      "text": "À luz desse Deus que nos conhece, qual prática simples você quer cultivar nesta semana sem depender do reconhecimento das pessoas?",
+      "tip": "Sugira oração, silêncio, leitura da Palavra ou serviço discreto. Valorize constância e companhia, não fiscalização."
+    }
+  ],
+  "conclusion": "Quem Deus conhece por inteiro não precisa provar uma imagem de perfeição. O secreto é lugar de comunhão e transformação. O que nasce ali, pela graça de Deus, transborda para os relacionamentos e decisões do cotidiano.",
+  "step": "Escolha uma prática discreta e possível para os próximos sete dias: reler um salmo, fazer uma pausa de silêncio, orar com sinceridade, confessar um erro a Deus ou ajudar alguém sem buscar reconhecimento. Repita-a com constância, sem transformar a prática em competição.",
+  "icebreakers": [
+    {
+      "level": "Mais elaborada",
+      "title": "O que ninguém vê",
+      "preparation": "Papéis, canetas e cartões com oração, silêncio, confissão, Palavra, constância, serviço.",
+      "text": "Cada pessoa escolhe um cartão e registra, somente para si, uma decisão realista que pode praticar no secreto nesta semana. Quem quiser compartilha apenas a prática escolhida. Reflitam sobre como hábitos que ninguém vê moldam a vida que todos veem."
+    },
+    {
+      "level": "Intermediária",
+      "title": "Raízes invisíveis",
+      "preparation": "Um desenho de árvore numa folha ou quadro; canetas.",
+      "text": "Completem juntos as raízes da árvore com palavras que representam o que cultivamos em particular. Na copa, anotem os frutos que essas práticas podem gerar nos relacionamentos e nas decisões. Relacionem com a comunhão diante de Deus."
+    },
+    {
+      "level": "Simples",
+      "title": "Uma pausa de verdade",
+      "preparation": "Nenhum material.",
+      "text": "Façam um minuto de silêncio. Depois, quem quiser completa a frase: Uma coisa que me ajudaria a estar mais presente diante de Deus é…"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Senhor, eu sei que Tu me sondas",
+      "artist": "Virginia Arruda",
+      "url": "https://www.youtube.com/watch?v=EYvw64m2s6k",
+      "duration": ""
+    },
+    {
+      "title": "Sonda-me, Usa-me",
+      "artist": "Aline Barros",
+      "url": "https://www.youtube.com/watch?v=zUOaDzTmpNA",
+      "duration": ""
+    },
+    {
+      "title": "131",
+      "artist": "Projeto Sola",
+      "url": "https://www.youtube.com/watch?v=8AwyBo16I1k",
+      "duration": "aprox. 4:13"
+    }
+  ],
+  "bible": [
+    "1 Senhor, tu investigaste minha vida e sabes quem eu sou.",
+    "2 Tu sabes quando me sento e quando me levanto; mesmo de longe, compreendes meus pensamentos.",
+    "3 Percebes meus caminhos e meu descanso; conheces toda a minha maneira de viver.",
+    "4 Antes que eu diga qualquer palavra, tu, Senhor, já a conheces completamente.",
+    "5 Estás à minha frente e atrás de mim, e pousas tua mão sobre mim.",
+    "6 Esse conhecimento me maravilha; é alto demais para que eu consiga alcançá-lo.",
+    "7 Para onde eu poderia ir, longe do teu Espírito? Onde escaparia da tua presença?",
+    "8 Se subisse aos céus, ali estarias. Se fizesse minha cama no mundo dos mortos, também ali estarias.",
+    "9 Se voasse nas asas da manhã e morasse no extremo do mar,",
+    "10 até lá tua mão me orientaria e tua destra me sustentaria.",
+    "11 Se eu imaginasse que a escuridão pudesse me esconder e que a luz ao meu redor virasse noite,",
+    "12 ainda assim as trevas não seriam escuras para ti. A noite brilha como o dia; para ti, luz e escuridão não são diferentes.",
+    "13 Foste tu quem formou o meu interior e me teceu no ventre de minha mãe.",
+    "14 Agradeço a ti pela maneira extraordinária como fui formado. Tuas obras são maravilhosas, e eu bem o reconheço.",
+    "15 Minha estrutura não estava oculta de ti quando fui formado em segredo, como algo tecido nas profundezas da terra.",
+    "16 Teus olhos viram meu corpo ainda sem forma. Os dias que me destinaste estavam registrados em teu livro antes que um deles existisse.",
+    "17 Como são preciosos para mim teus pensamentos, ó Deus! É enorme o seu número.",
+    "18 Se os contasse, seriam mais que os grãos de areia. Ao despertar, ainda estou contigo.",
+    "19 Ó Deus, se exterminasses os perversos! Afastem-se de mim, homens violentos.",
+    "20 Eles falam contra ti com intenções perversas; teus inimigos usam teu nome de forma enganosa.",
+    "21 Senhor, não rejeito os que te rejeitam e não me indigno com os que se levantam contra ti?",
+    "22 Eu os rejeito inteiramente e os considero meus inimigos.",
+    "23 Examina-me, ó Deus, e conhece meu coração; põe-me à prova e reconhece minhas inquietações.",
+    "24 Vê se sigo algum caminho que te ofende e conduz-me pelo caminho eterno."
+  ],
+  "bibleNote": "Tradução de apoio em linguagem própria da adaptação; sugerimos conferir a passagem na Bíblia utilizada pelo grupo."
+}
