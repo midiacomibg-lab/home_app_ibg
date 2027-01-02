@@ -1,6 +1,13 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Apresentação de Bebês | IBG</title><meta name="robots" content="noindex"><style>
 body{margin:0;background:#eef3f1;color:#18332e;font:16px system-ui}main{max-width:650px;margin:auto;padding:28px 20px 60px}h1{font-family:Georgia,serif;font-size:clamp(2rem,7vw,3rem);line-height:1.05}form{background:white;padding:clamp(16px,4vw,30px);border-radius:18px}fieldset{border:1px solid #b6cbc4;border-radius:10px;margin:0 0 16px;padding:14px}label{display:block;font-weight:600;margin:12px 0}input,select,button{box-sizing:border-box;width:100%;font:inherit;padding:10px;margin-top:5px;border-radius:7px;border:1px solid #78938a;background:white}button{background:#164d40;color:white;font-weight:700;cursor:pointer}button:disabled{opacity:.6}p{line-height:1.5}
 #form label[hidden]{display:none!important}
+
+#status:empty{display:none}
+.send-progress{display:flex;align-items:center;gap:10px;margin:14px 0 0;font-weight:600}
+.send-progress[hidden]{display:none}
+.send-spinner{display:inline-block;width:18px;height:18px;flex:0 0 18px;border:2px solid #a8c4bb;border-top-color:#164d40;border-radius:50%;animation:ibg-spin .8s linear infinite}
+@keyframes ibg-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.send-spinner{animation:none}}
 </style></head><body><main>
 <p>Igreja Batista da Graça</p><h1>Apresentação de Bebês</h1>
 <section aria-label="Antes de começar">
@@ -21,6 +28,7 @@ body{margin:0;background:#eef3f1;color:#18332e;font:16px system-ui}main{max-widt
 <p>Escolha fotos adequadas para exibição pública. Evite imagens de parto. As fotos enviadas ficam em uma pasta do Drive acessível a quem tem o link.</p>
 <label hidden>Deixe em branco<input name="site" tabindex="-1" autocomplete="off"></label>
 <button disabled>Enviar solicitação</button>
+<p id="envio-progresso" class="send-progress" role="status" aria-live="polite" hidden><span class="send-spinner" aria-hidden="true"></span><span id="envio-etapa"></span></p>
 <p id="status" role="status" aria-live="polite"></p></form></main>
 <script>
 const form = document.getElementById('form');
@@ -28,6 +36,15 @@ const statusBox = document.getElementById('status');
 const endpoint = "https://script.google.com/macros/s/AKfycbzfuUJasd35AGa4Q4F6Funr6eFxRcFuc6gA33XUjq0oph9JicBZNbYWlsFFNAw3LV9e/exec";
 const dataDesejada = form.elements.namedItem('data');
 const botaoEnviar = form.querySelector('button');
+const progresso = document.getElementById('envio-progresso');
+const etapa = document.getElementById('envio-etapa');
+function atualizarEnvio(mensagem) {
+  const ativo = Boolean(mensagem);
+  progresso.hidden = !ativo;
+  etapa.textContent = mensagem;
+  botaoEnviar.disabled = ativo;
+  botaoEnviar.textContent = ativo ? 'Enviando…' : 'Enviar solicitação';
+}
 async function carregarDatas() {
   botaoEnviar.disabled = true;
   try {
@@ -60,32 +77,36 @@ async function preparar(foto) {
     desenho.fillStyle = '#fff';
     desenho.fillRect(0,0,tela.width,tela.height);
     desenho.drawImage(imagem,0,0,tela.width,tela.height);
-    for (const qualidade of [.82,.65,.45]) {
+    for (const qualidade of [.82,.72,.60,.48]) {
       const base64 = tela.toDataURL('image/jpeg', qualidade).split(',')[1];
-      if (base64.length < 1333334) return base64;
+      if (base64.length <= 800000 || (qualidade === .48 && base64.length < 1333334)) return base64;
     }
     throw new Error('Foto grande demais.');
   } finally { URL.revokeObjectURL(url); }
 }
 form.addEventListener('submit', async evento => {
   evento.preventDefault();
+  if (botaoEnviar.disabled) return;
   const dados = Object.fromEntries(new FormData(form));
   const fotos = [...document.getElementById('fotos').files];
   if (fotos.length < 5 || fotos.length > 10) {
     statusBox.textContent = 'Selecione de 5 a 10 fotos.';
     return;
   }
-  const botao = form.querySelector('button');
-  botao.disabled = true;
-  statusBox.textContent = 'Preparando e enviando as fotos…';
+  statusBox.textContent = '';
+  atualizarEnvio('Preparando as fotos…');
   try {
     dados.fotos = [];
-    for (const foto of fotos) dados.fotos.push(await preparar(foto));
+    for (const [indice, foto] of fotos.entries()) {
+      atualizarEnvio('Preparando foto ' + (indice + 1) + ' de ' + fotos.length + '…');
+      dados.fotos.push(await preparar(foto));
+    }
   } catch {
     statusBox.textContent = 'Não conseguimos abrir ou reduzir uma foto. Tente usar imagens JPEG ou PNG.';
-    botao.disabled = false;
+    atualizarEnvio('');
     return;
   }
+  atualizarEnvio('Enviando as fotos e registrando o pedido. Mantenha esta página aberta…');
   try {
     const respostaHttp = await fetch(endpoint, {
       method:'POST', credentials:'omit',
@@ -99,7 +120,7 @@ form.addEventListener('submit', async evento => {
   } catch {
     statusBox.textContent = 'Não foi possível verificar o envio. Entre em contato com a IBG antes de tentar novamente.';
   } finally {
-    botao.disabled = false;
+    atualizarEnvio('');
   }
 });
 </script></body></html>
